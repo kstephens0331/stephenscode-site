@@ -79,7 +79,7 @@ export const basicAddOns: Service[] = [
     slug: 'maintenance-plan',
     category: 'addon-basic',
     price: 50,
-    priceLabel: '$50-$100/mo',
+    priceLabel: 'From $50/mo',
     shortDescription: 'Ongoing website maintenance, updates, and support',
     longDescription: `Keep your website running smoothly, securely, and optimally with our comprehensive Maintenance Plan. For a low monthly fee starting at just $50, we handle all the technical aspects of keeping your website healthy while you focus on running your business. No more worrying about security vulnerabilities, broken links, outdated content, or technical issues. We've got you covered.
 
@@ -89,7 +89,7 @@ export const basicAddOns: Service[] = [
 
     We proactively monitor your website and address issues before they become problems. If a security update is released, we apply it immediately. If your site starts loading slower, we investigate and optimize. If a contact form stops working, we fix it before you even notice. This proactive approach prevents the costly downtime and emergency repairs that come from neglecting website maintenance.
 
-    Our maintenance plans are perfect for businesses without dedicated IT staff, websites that need regular content updates, e-commerce sites where uptime is critical, companies wanting peace of mind about their online presence, and organizations that want priority support when issues arise. We offer three tiers: Basic ($50/month) for simple sites, Professional ($75/month) for business sites with regular updates, and E-Commerce ($100/month) for online stores requiring maximum uptime and security.`,
+    Our maintenance plans are perfect for businesses without dedicated IT staff, websites that need regular content updates, e-commerce sites where uptime is critical, companies wanting peace of mind about their online presence, and organizations that want priority support when issues arise. We offer three tiers: Basic ($50/month) for simple sites, Professional ($75/month) for business sites with regular updates, and E-Commerce ($100/month) for online stores requiring maximum uptime and security. Platforms with more connected systems, like reservations, online ordering, or custom dashboards, get a plan quoted to fit.`,
     features: [
       'Monthly software and plugin updates',
       '24/7 security monitoring',
@@ -131,7 +131,7 @@ export const basicAddOns: Service[] = [
   faqs: [
     {
       "question": "How much does the Maintenance Plan cost, and what's included?",
-      "answer": "The Maintenance Plan runs $50 to $100 per month depending on the coverage level you choose. Every tier includes monthly software and plugin updates, 24/7 security monitoring, daily automated backups with 30-day retention, 99.9% uptime monitoring, and up to 2 hours of content updates per month."
+      "answer": "The Maintenance Plan starts at $50 per month, and the price depends on the coverage level you choose. Every tier includes monthly software and plugin updates, 24/7 security monitoring, daily automated backups with 30-day retention, 99.9% uptime monitoring, and up to 2 hours of content updates per month."
     },
     {
       "question": "I already get 90 days of support after launch. Do I still need this?",

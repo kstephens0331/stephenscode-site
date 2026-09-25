@@ -215,7 +215,7 @@ const faqs: FAQItem[] = [
   {
     category: 'Support & Maintenance',
     question: 'What happens after my website launches?',
-    answer: 'You get 90 days of free support for questions and minor tweaks. After that, you can handle it yourself, hire us for specific updates, or sign up for a monthly maintenance plan ($50-100/month depending on needs).'
+    answer: 'You get 90 days of free support for questions and minor tweaks. After that, you can handle it yourself, hire us for specific updates, or sign up for a monthly maintenance plan (starting at $50/month).'
   },
   {
     category: 'Support & Maintenance',

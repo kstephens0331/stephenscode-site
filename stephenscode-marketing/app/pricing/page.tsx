@@ -116,7 +116,7 @@ const pricingFaqs = [
   },
   {
     question: 'Do you offer ongoing maintenance and support?',
-    answer: 'Yes. We offer optional maintenance plans starting at $50-100/month that include updates, security monitoring, backups, and minor content changes. We also provide hourly support for larger updates or changes outside the maintenance scope.',
+    answer: 'Yes. We offer optional maintenance plans starting at $50/month that include updates, security monitoring, backups, and minor content changes. We also provide hourly support for larger updates or changes outside the maintenance scope.',
   },
   {
     question: 'What about hosting and domain costs?',

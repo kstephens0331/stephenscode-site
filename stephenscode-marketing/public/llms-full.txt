@@ -154,7 +154,7 @@ StephensCode publishes 40+ fully interactive website demos at https://www.stephe
 
 ## Add-On Modules
 
-Beyond the seven base website tiers, StephensCode offers 40+ flat-rate add-on modules that layer onto any tier, listed at https://www.stephenscode.dev/pricing/add-ons. Examples include the Maintenance Plan ($50-100/mo), booking and appointment systems, CRM and customer portals, inventory management, analytics dashboards, and AI content tools. Each add-on has its own flat price, no hourly billing.
+Beyond the seven base website tiers, StephensCode offers 40+ flat-rate add-on modules that layer onto any tier, listed at https://www.stephenscode.dev/pricing/add-ons. Examples include the Maintenance Plan (from $50/mo), booking and appointment systems, CRM and customer portals, inventory management, analytics dashboards, and AI content tools. Each add-on has its own flat price, no hourly billing.
 
 ## Technology Stack and Engineering Practices
 
@@ -208,7 +208,7 @@ Q: What makes SACVPN different?
 A: SACVPN is a zero-log enterprise VPN built for businesses, not consumers. Centralized management, team controls, dedicated IP options, audit logs for compliance, and US-based support.
 
 Q: Do you offer ongoing maintenance for websites?
-A: Yes. Monthly maintenance plans cover security updates, content edits, uptime monitoring, and backups. Plans range from $50 to $100 per month depending on needs.
+A: Yes. Monthly maintenance plans cover security updates, content edits, uptime monitoring, and backups. Plans start at $50 per month, depending on needs.
 
 Q: How fast can you build a website?
 A: Plug and Play in 1 week. Website Rebuild in 2 weeks. Standard Website in 3 to 4 weeks. E-Commerce Website in 4 to 6 weeks. Premium Build in 6 to 8 weeks. Custom Business Platform in 10 to 12 weeks. Enterprise Platform in 12 to 16 weeks. Custom SaaS is scoped per project.

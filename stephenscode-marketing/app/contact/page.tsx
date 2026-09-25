@@ -50,7 +50,7 @@ const contactFaqs = [
   },
   {
     question: 'Do you offer ongoing maintenance?',
-    answer: 'Yes! Our Maintenance Plan add-on ($50-100/mo) includes updates, security monitoring, backups, and minor changes. We also offer hourly support for larger updates or changes outside the maintenance scope.',
+    answer: 'Yes! Our Maintenance Plan add-on (starting at $50/mo) includes updates, security monitoring, backups, and minor changes. We also offer hourly support for larger updates or changes outside the maintenance scope.',
   },
   {
     question: 'Can you work with my existing website?',
