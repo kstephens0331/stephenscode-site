@@ -104,7 +104,7 @@ const pricingFaqs = [
   },
   {
     question: 'Do you require payment upfront?',
-    answer: 'We typically split payments: 50% to start the project, and 50% upon completion before launch. For larger projects over $3,000, we can discuss milestone-based payments to make it more manageable for your cash flow.',
+    answer: 'No. Every package offers 0% financing. You can pay in full, split it 50% to start and 50% at launch, or put 20% down and spread the rest over 6 or 12 monthly payments with no interest. Your total price is the same whichever option you choose.',
   },
   {
     question: 'What technologies do you use?',
@@ -193,12 +193,12 @@ export default function PricingPage() {
             </div>
 
             <h1 className="mt-8 font-display text-display font-bold text-white animate-fade-in-up animation-delay-200">
-              One number. Paid up front.
-              <span className="block text-gray-500 mt-2">That is the whole model.</span>
+              One number. Paid your way.
+              <span className="block text-gray-500 mt-2">0% financing on every package.</span>
             </h1>
 
             <p className="mt-6 max-w-2xl text-lg leading-8 text-gray-300 animate-fade-in-up animation-delay-400">
-              Seven flat-rate tiers from $250 to $7,500+, every one with 90 days of post-launch support included. No hourly billing, no hidden fees. You know the exact cost before we start.
+              Seven flat-rate tiers from $250 to $7,500+, every one with 90 days of post-launch support included. Pay in full, split it 50/50, or spread it over 6 or 12 months at 0% interest. No hourly billing, no hidden fees. You know the exact cost before we start.
             </p>
 
             <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:items-center animate-fade-in-up animation-delay-600">
